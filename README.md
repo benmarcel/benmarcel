@@ -56,7 +56,7 @@ Paste any suspicious message and get an instant AI breakdown of links, sender in
  Your smart assistant for agriculture. Connect with experts, manage your farm, and get real-time support.
  *React · tailwind css · Node.js · Express.js · Mongo db*
  
- 🔹 **[CoWatch](https://net-chill-nine.vercel.app/)**  
+ 🔹 **[CoWatch]https://cowatch-jet.vercel.app)**  
 Your real-time co-watching platform. Create rooms, sync YouTube videos, chat, and jump on voice calls with friends in real time.  
 *TypeScript · Vite · Tailwind CSS · Node.js · Express.js · Socket.IO · WebRTC*
 
